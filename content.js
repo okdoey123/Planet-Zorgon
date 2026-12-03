@@ -115,6 +115,33 @@ const GAMES = [
 ];
 const COMICS = [
   {
+    "title": "Batman: Year One",
+    "year": "1987",
+    "date": "2026-12-04",
+    "image": "",
+    "score": 0,
+    "verdict": "",
+    "review": "",
+    "credits": [
+      [
+        "Writer",
+        "Frank Miller"
+      ],
+      [
+        "Artist",
+        "David Mazzucchelli"
+      ],
+      [
+        "Colorist",
+        "Richmond Lewis"
+      ],
+      [
+        "Publisher",
+        "DC Comics"
+      ]
+    ]
+  },
+  {
     "title": "Batman: Arkham Asylum — A Serious House on Serious Earth",
     "year": "1989",
     "date": "2026-11-25",

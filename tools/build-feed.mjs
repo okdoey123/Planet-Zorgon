@@ -77,7 +77,7 @@ for (const [cat, arr] of [["movies", MOVIES], ["games", GAMES], ["comics", COMIC
   const used = {};
   arr.forEach((it) => {
     let s = slug(it.title); if (used[s]) s += "-" + ++used[s]; else used[s] = 1; // same rule as the site
-    if (it.sample) return;
+    if (it.sample || !String(it.review || "").trim()) return; // no email until the review is written
     items.push({ title: `${LABEL[cat]} review: ${it.title}`, link: `${SITE_URL}/review.html#${cat}--${s}`, date: day(it.date), text: plain([it.verdict, it.review].filter(Boolean).join("\n\n")) });
   });
 }

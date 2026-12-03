@@ -1,5 +1,32 @@
 [
   {
+    "title": "Batman: Year One",
+    "year": "1987",
+    "date": "2026-12-04",
+    "image": "",
+    "score": "",
+    "verdict": "",
+    "review": "",
+    "credits": [
+      {
+        "label": "Writer",
+        "value": "Frank Miller"
+      },
+      {
+        "label": "Artist",
+        "value": "David Mazzucchelli"
+      },
+      {
+        "label": "Colorist",
+        "value": "Richmond Lewis"
+      },
+      {
+        "label": "Publisher",
+        "value": "DC Comics"
+      }
+    ]
+  },
+  {
     "title": "Batman: Arkham Asylum — A Serious House on Serious Earth",
     "year": "1989",
     "date": "2026-11-25",

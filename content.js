@@ -120,7 +120,7 @@ const COMICS = [
     "date": "2026-12-04",
     "image": "images/batman-year-one.jpg",
     "score": 3.5,
-    "verdict": "",
+    "verdict": "I'M BATMANNN",
     "review": "A decent entry in the Batman comics. It is a fresh retelling by the GOAT, Frank Miller. It introduces only a few characters from the universe, like Gordon, Selina and, of course, the GOAT himself, Alfred. As a starter comic, it does a decent job of building Batman as a character and shows how and why certain people come to like him.\n\nGotham is hell on earth, and only a rich kid with parental trauma can fix it. It is simple and hits all the sweet spots possible.",
     "credits": [
       [

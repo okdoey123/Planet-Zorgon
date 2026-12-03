@@ -118,7 +118,7 @@ const COMICS = [
     "title": "Batman: Year One",
     "year": "1987",
     "date": "2026-12-04",
-    "image": "",
+    "image": "images/batman-year-one.jpg",
     "score": 0,
     "verdict": "",
     "review": "",

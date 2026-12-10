@@ -886,5 +886,27 @@ html[data-sky="dawn"] .planet, html[data-sky="dusk"] .planet { filter: brightnes
 .sky-body--moon { filter: drop-shadow(0 0 18px rgba(243, 240, 247, .45)); }
 .motion .sky-body__rays { transform-origin: 50px 50px; transform-box: view-box; animation: rays 40s linear infinite; }
 @keyframes rays { to { transform: rotate(360deg); } }
-.hero > :not(.sky-body):not(.hero__sparks), .rv-hero > :not(.sky-body) { position: relative; z-index: 1; }
+.hero > :not(.sky-body):not(.hero__sparks):not(.zorgling):not(.munch), .rv-hero > :not(.sky-body) { position: relative; z-index: 1; }
 @media (max-width: 860px) { .sky-body { width: 48px; } }
+
+/* ---------------------------------------------------------------------
+   THE ZORGLING — a star-eating monster in the top section (monster.js)
+   --------------------------------------------------------------------- */
+.zorgling { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 3; pointer-events: none; }
+.munch {
+  position: absolute; z-index: 4; right: var(--gutter); bottom: var(--s5); margin: 0;
+  display: inline-flex; align-items: center; gap: var(--s2);
+  padding: var(--s2) var(--s4) var(--s2) var(--s3);
+  border-radius: 999px; background: var(--ink); color: var(--paper);
+  font-weight: 700; font-stretch: 85%; font-size: .88rem; font-variant-numeric: tabular-nums;
+  box-shadow: 0 2px 4px rgba(0,0,0,.18), 0 14px 30px -12px rgba(0,0,0,.5);
+  pointer-events: none; user-select: none;
+}
+.munch svg { width: 16px; height: 16px; color: var(--yellow); flex: none; }
+.munch b { margin-left: var(--s2); color: var(--yellow); font-weight: 760; }
+.munch.is-pop svg { animation: munch-pop .5s var(--ease-out); }
+@keyframes munch-pop { 0% { transform: scale(1.9) rotate(40deg); } 100% { transform: none; } }
+@media (max-width: 860px) {
+  .munch { top: calc(var(--s8) + 6px); bottom: auto; right: var(--gutter); font-size: .8rem; }
+}
+@media (prefers-reduced-motion: reduce) { .munch.is-pop svg { animation: none; } }

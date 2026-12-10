@@ -117,6 +117,21 @@ const MOVIES = [
 ];
 const GAMES = [
   {
+    "title": "Control Resonant",
+    "year": "2026",
+    "date": "2026-12-10",
+    "image": "images/control-resonant.jpg",
+    "score": 4.5,
+    "verdict": "CONTROL, but make the level upside down",
+    "review": "This is an improvement in every sense I can think of over the first game, and that in itself is pretty impressive. It has no reason to be this good.\n\nThe combat does get repetitive towards the middle, but then, towards the end, they make it 2D. I'm not kidding. These people at Remedy know their shit. The story is much simpler and easier to follow while still introducing complex themes and ideas, and that in itself is impressive.\n\nThe combat has its flaws, but it mostly works really well. It definitely borrows from its predecessor but does not fully rely on it. It has its own identity, and it shows.\n\nPlus, you can pet dogs in it. Half a star for petting the dog.",
+    "credits": [
+      [
+        "Developer",
+        "Remedy Entertainment"
+      ]
+    ]
+  },
+  {
     "title": "Valor Mortis",
     "year": "2026",
     "date": "2026-11-25",

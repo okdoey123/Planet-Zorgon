@@ -157,7 +157,7 @@ const COMICS = [
     "year": "2024",
     "date": "2026-12-20",
     "image": "",
-    "score": 0,
+    "score": 4.5,
     "verdict": "I AM BATMAN, but bigger",
     "review": "This version of Batman takes itself seriously, but not at the same time, and it changes a few things around. And I swear to God, Batman has never been more brutal or more merciless than he is here.\n\nIt takes the origin of every character and flips it, not to the point where they become someone else, but just different enough to keep you hooked. For some reason, Cobblepot (the Penguin), Harvey Dent and Eddie (the Riddler) are Batman's friends. They ultimately become who they are in the usual comics, but because of Batman.\n\nAnd the masterstroke of the genius Scott Snyder is that he reversed Joker and Batman. Now the Joker is a multi-billionaire with a butler, and Batman is just some fucking guy. But even though they changed the backstories and everything, the core remains the same, which I think is quite impressive.",
     "credits": [

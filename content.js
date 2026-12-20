@@ -228,6 +228,13 @@ const COMICS = [
 ];
 const MISERIES = [
   {
+    "date": "2026-12-20",
+    "title": "Entry 10",
+    "misery": 3,
+    "image": "",
+    "text": "Man, I never thought this college could make TEDx even worse."
+  },
+  {
     "date": "2026-12-10",
     "title": "Entry 9",
     "misery": 3,

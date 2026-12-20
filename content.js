@@ -230,7 +230,7 @@ const MISERIES = [
   {
     "date": "2026-12-20",
     "title": "Entry 10",
-    "misery": 3,
+    "misery": 2,
     "image": "",
     "text": "Man, I never thought this college could make TEDx even worse."
   },

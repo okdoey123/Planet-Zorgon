@@ -50,6 +50,25 @@ const ABOUT = {
 };
 const MOVIES = [
   {
+    "title": "King",
+    "year": "2026",
+    "date": "2026-12-30",
+    "image": "images/king.jpg",
+    "score": 2,
+    "verdict": "ENOUGH with the masala, SRK. Now please focus on a good story.",
+    "review": "After a very long time, a movie has made me feel things, and those things are sleep deprivation. This was a three-hour movie that could have been done in an hour and a half. It's bloated, stupid at points, and some scenes are just horrible.\n\nBut it's not all bad. SRK is fine, Suhana is fine, and Abhishek is surprisingly good. Apart from that, there's nothing good about the film.\n\nThis film made me realize that SRK now needs a film to act in, not a video game where he is the main character.",
+    "credits": [
+      [
+        "Director",
+        "Siddharth Anand"
+      ],
+      [
+        "Starring",
+        "Shah Rukh Khan, Suhana Khan, Abhishek Bachchan"
+      ]
+    ]
+  },
+  {
     "title": "Drishyam 3: The Conclusion",
     "year": "2026",
     "date": "2026-12-10",
@@ -156,7 +175,7 @@ const COMICS = [
     "title": "Absolute Batman (Vol. 1–3)",
     "year": "2024",
     "date": "2026-12-20",
-    "image": "",
+    "image": "images/absolute-batman.jpg",
     "score": 4.5,
     "verdict": "I AM BATMAN, but bigger",
     "review": "This version of Batman takes itself seriously, but not at the same time, and it changes a few things around. And I swear to God, Batman has never been more brutal or more merciless than he is here.\n\nIt takes the origin of every character and flips it, not to the point where they become someone else, but just different enough to keep you hooked. For some reason, Cobblepot (the Penguin), Harvey Dent and Eddie (the Riddler) are Batman's friends. They ultimately become who they are in the usual comics, but because of Batman.\n\nAnd the masterstroke of the genius Scott Snyder is that he reversed Joker and Batman. Now the Joker is a multi-billionaire with a butler, and Batman is just some fucking guy. But even though they changed the backstories and everything, the core remains the same, which I think is quite impressive.\n\nAnd holy fuck, the shit they did with Bane. Bane was already a fucking Venom junkie (Venom is basically a steroid), and he was pretty fucking huge. But holy fuck, they made Bane even bigger, which I didn't think was possible. To be fair, they made Batman bigger too, so I think it balances out.",

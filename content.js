@@ -56,7 +56,7 @@ const MOVIES = [
     "image": "images/king.jpg",
     "score": 2,
     "verdict": "ENOUGH with the masala, SRK. Now please focus on a good story.",
-    "review": "After a very long time, a movie has made me feel things, and those things are sleep deprivation. This was a three-hour movie that could have been done in an hour and a half. It's bloated, stupid at points, and some scenes are just horrible.\n\nBut it's not all bad. SRK is fine, Suhana is fine, and Abhishek is surprisingly good. Apart from that, there's nothing good about the film.\n\nThis film made me realize that SRK now needs a film to act in, not a video game where he is the main character.",
+    "review": "After a very long time, a movie has made me feel things, and those things are sleep deprivation. This was a three-hour movie that could have been done in an hour and a half. It's bloated, stupid at points, and some scenes are just horrible.\n\nBut SRK is not all bad, Suhana is fine, and Abhishek is surprisingly good. Apart from that, there's nothing good about the film.\n\nThis film made me realize that SRK now needs a film to act in, not a video game where he is the main character.",
     "credits": [
       [
         "Director",
